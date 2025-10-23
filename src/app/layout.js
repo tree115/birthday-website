@@ -1,8 +1,8 @@
 import "./globals.css"
 
 export const metadata = {
-  title: "I'm Sorry",
-  description: "A heartfelt apology website",
+  title: "☺️",
+  description: "A special thing",
 }
 
 export default function RootLayout({ children }) {
